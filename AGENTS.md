@@ -9,8 +9,8 @@
 - Run `git checkout -b feature/<kebab-case-name>`.
 ```
 - Don't create automatic commit by your own untill I say you or give you instruction for making commit.
-- Don't create any commit script by yourself such as commit.sh. Follow the commit instruction I asked you to follow.  
-- For commit don't create new branch. 
+- Don't create new branch for making commit. Commit in the existing branch.
+- Don't create any commit script by yourself such as commit.sh. Follow the commit instruction I asked you to follow. 
 
 
 ## DOCS

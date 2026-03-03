@@ -13,6 +13,11 @@
 - Don't create any commit script by yourself such as commit.sh. Follow the commit instruction I asked you to follow. 
 
 
+## Design and development guide
+Before implementing any coding task (new feature, debug, code review, code refactor) it must be compliant with development and design rules(must): 
+
+Design and development guide for this project: `.ai-core/project-resources/{project-name}/project-design-and-development-rules/`
+
 ## DOCS
 
 We keep all important docs in `.ai-core/project-resources/{project-name}/docs/` folder and keep updating them, structure like below

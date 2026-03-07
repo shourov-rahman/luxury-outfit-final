@@ -5,7 +5,9 @@
 **Meta Description:** High waist shapewear for saree and kameez. Breathable comfort, smooth fit, free size exchange, and cash on delivery across Bangladesh.  
 ---
 
+Page Path: /landing-page/high-waist-shaper/
 ---
+
 ## Hero + Value Proposition
 ### Section Details
 

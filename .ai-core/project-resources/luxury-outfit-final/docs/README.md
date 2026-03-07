@@ -5,6 +5,7 @@
 
 ## System
 - `system/tooling.md`
+- `system/project_architecture.md`
 
 ## SOP
-- (Add SOP documents here as they are created)
+- `sop/add-landing-page.md`

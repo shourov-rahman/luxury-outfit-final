@@ -12,6 +12,7 @@ This repository is a Vite-powered, static landing page site for Luxury Outfit pr
 - Build tool: Vite
 - Language: Vanilla JavaScript (ES modules)
 - Styling: Inline component `<style>` blocks (no global CSS files)
+- Icons: Font Awesome (free)
 - Package manager: pnpm
 - Linting/formatting: ESLint (flat config), Prettier
 
@@ -54,6 +55,7 @@ This repository is a Vite-powered, static landing page site for Luxury Outfit pr
 
 ## Integration Points
 - Google Fonts are imported within component styles using `@import`.
+- Font Awesome icons are available via the `@fortawesome/fontawesome-free` package.
 - The landing page index uses external image URLs from Unsplash.
 
 ## Database Schema

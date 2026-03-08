@@ -6,7 +6,7 @@
 
 ## 1. Product Overview
 
-Luxury Outfit is a newly launched D2C women's innerwear brand targeting Bangladeshi women. The website serves as the primary sales channel, built to convert social media traffic into purchases by establishing trust, communicating sizing clearly, and providing a seamless buying experience.
+Luxury Outfit is a newly launched D2C women's innerwear brand targeting Bangladeshi women. The ecommerce website serves as the primary sales channel, built to convert social media traffic into purchases by establishing trust, communicating sizing clearly, and providing a seamless buying experience.
 
 ---
 

@@ -1,3 +1,4 @@
+import '@fortawesome/fontawesome-free/css/all.min.css';
 import { initHighWaistShaper } from "./pages/landing-page/high-waist-shaper";
 import { initLandingPageIndex } from "./pages/landing-page/index";
 

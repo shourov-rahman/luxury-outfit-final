@@ -83,6 +83,8 @@ export const renderRiskReversal = () => {
         transition: all 300ms ease;
       }
 
+      .guarantee-icon-container i { font-size: 24px; }
+
       .guarantee-badge:hover .guarantee-icon-container {
         background-color: #f43f5e;
         color: #ffffff;
@@ -137,25 +139,25 @@ export const renderRiskReversal = () => {
         <div class="guarantee-grid">
           <div class="guarantee-badge">
             <div class="guarantee-icon-container">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"></rect><line x1="2" y1="10" x2="22" y2="10"></line></svg>
+              <i class="fa-solid fa-hand-holding-dollar" aria-hidden="true"></i>
             </div>
             <span class="guarantee-name">ক্যাশ অন ডেলিভারি</span>
           </div>
           <div class="guarantee-badge">
             <div class="guarantee-icon-container">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"></polyline><polyline points="1 20 1 14 7 14"></polyline><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path></svg>
+              <i class="fa-solid fa-arrows-rotate" aria-hidden="true"></i>
             </div>
             <span class="guarantee-name">ফ্রি সাইজ এক্সচেঞ্জ</span>
           </div>
           <div class="guarantee-badge">
             <div class="guarantee-icon-container">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+              <i class="fa-solid fa-shield-heart" aria-hidden="true"></i>
             </div>
             <span class="guarantee-name">কোয়ালিটি গ্যারান্টি</span>
           </div>
           <div class="guarantee-badge">
             <div class="guarantee-icon-container">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+              <i class="fa-solid fa-truck-fast" aria-hidden="true"></i>
             </div>
             <span class="guarantee-name">দ্রুত ডেলিভারি</span>
           </div>
@@ -169,4 +171,3 @@ export const renderRiskReversal = () => {
     </section>
   `;
 };
-

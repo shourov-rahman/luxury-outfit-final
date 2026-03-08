@@ -117,6 +117,8 @@ export const renderSocialProof = () => {
         gap: 4px;
       }
 
+      .verified-badge i { font-size: 12px; }
+
       @media (max-width: 640px) {
         .testimonial-card { padding: 20px; }
         .testimonial-quote { font-size: 15px; }
@@ -133,7 +135,7 @@ export const renderSocialProof = () => {
             <div class="testimonial-footer">
               <span class="author-name">জান্নাত আরা</span>
               <span class="verified-badge">
-                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
                 Verified
               </span>
             </div>
@@ -145,7 +147,7 @@ export const renderSocialProof = () => {
             <div class="testimonial-footer">
               <span class="author-name">ফারহানা ইসলাম</span>
                <span class="verified-badge">
-                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
                 Verified
               </span>
             </div>
@@ -157,7 +159,7 @@ export const renderSocialProof = () => {
             <div class="testimonial-footer">
               <span class="author-name">আফসানা নূর</span>
                <span class="verified-badge">
-                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
                 Verified
               </span>
             </div>
@@ -169,7 +171,7 @@ export const renderSocialProof = () => {
             <div class="testimonial-footer">
               <span class="author-name">রাশেদ মাহমুদ</span>
                <span class="verified-badge">
-                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
                 Verified
               </span>
             </div>
@@ -181,7 +183,7 @@ export const renderSocialProof = () => {
             <div class="testimonial-footer">
               <span class="author-name">লাবিবা তাসনিম</span>
                <span class="verified-badge">
-                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
                 Verified
               </span>
             </div>
@@ -193,7 +195,7 @@ export const renderSocialProof = () => {
             <div class="testimonial-footer">
               <span class="author-name">শারমিন সুলতানা</span>
                <span class="verified-badge">
-                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
                 Verified
               </span>
             </div>
@@ -203,4 +205,3 @@ export const renderSocialProof = () => {
     </section>
   `;
 };
-

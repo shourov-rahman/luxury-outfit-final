@@ -128,6 +128,7 @@ export const renderSolutionShowcase = () => {
       .benefit-icon {
         color: #f43f5e;
         transition: all 300ms ease;
+        font-size: 20px;
       }
 
       .benefit-item:hover .benefit-icon {
@@ -190,28 +191,28 @@ export const renderSolutionShowcase = () => {
           <div class="benefit-grid">
             <div class="benefit-item">
               <span class="benefit-title">
-                <svg class="benefit-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                <i class="fa-solid fa-circle-check benefit-icon" aria-hidden="true"></i>
                 সারাদিন আরাম
               </span>
               <span class="benefit-desc">অত্যন্ত উন্নত ও নরম ব্রিদেবল ফেব্রিক যা সারাদিন পরে থাকলেও বিরক্তিকর লাগে না।</span>
             </div>
             <div class="benefit-item">
               <span class="benefit-title">
-                <svg class="benefit-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                <i class="fa-solid fa-circle-check benefit-icon" aria-hidden="true"></i>
                 স্মুথ ফিগার
               </span>
               <span class="benefit-desc">শরীরের এক্সট্রা ফ্যাট নিখুঁতভাবে লুকিয়ে আপনাকে দেখায় আরও স্লিম ও লাবণ্যময়ী।</span>
             </div>
             <div class="benefit-item">
               <span class="benefit-title">
-                <svg class="benefit-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                <i class="fa-solid fa-circle-check benefit-icon" aria-hidden="true"></i>
                 পারফেক্ট ফিটিং
               </span>
               <span class="benefit-desc">শাড়ি বা কামিজ—যেকোনো পোশাকেই দেয় পারফেক্ট ও কনফিডেন্ট একটি লুক।</span>
             </div>
             <div class="benefit-item">
               <span class="benefit-title">
-                <svg class="benefit-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                <i class="fa-solid fa-circle-check benefit-icon" aria-hidden="true"></i>
                 অ্যাডজাস্টমুক্ত ডিজাইন
               </span>
               <span class="benefit-desc">বিশেষ ডিজাইনের কারণে একবার পরলেই বডি শেপের সাথে এমনভাবে সেট হয়ে যায় যা বারবার এডজাস্ট করতে হবে না।</span>
@@ -226,4 +227,3 @@ export const renderSolutionShowcase = () => {
     </section>
   `;
 };
-

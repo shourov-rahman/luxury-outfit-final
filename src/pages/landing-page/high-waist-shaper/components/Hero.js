@@ -162,6 +162,8 @@ export const renderHero = () => {
         gap: 0.5rem;
       }
 
+      .trust-item i { font-size: 20px; }
+
       .hero-image-wrapper {
         position: relative;
         border-radius: 24px;
@@ -202,15 +204,15 @@ export const renderHero = () => {
           </div>
           <div class="trust-strip">
             <span class="trust-item">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+              <i class="fa-solid fa-arrows-rotate" aria-hidden="true"></i>
               ফ্রি সাইজ এক্সচেঞ্জ
             </span>
             <span class="trust-item">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+              <i class="fa-solid fa-hand-holding-dollar" aria-hidden="true"></i>
               ক্যাশ অন ডেলিভারি
             </span>
             <span class="trust-item">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"></line><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+              <i class="fa-solid fa-tag" aria-hidden="true"></i>
               মূল্য: ৳৬০০
             </span>
           </div>
@@ -222,4 +224,3 @@ export const renderHero = () => {
     </section>
   `;
 };
-

@@ -127,6 +127,7 @@ export const renderUseCases = () => {
       .scenario-icon {
         color: #f43f5e;
         flex-shrink: 0;
+        font-size: 16px;
       }
 
       @media (max-width: 640px) {
@@ -148,15 +149,15 @@ export const renderUseCases = () => {
               <h3 class="scenario-title">অফিস বা কর্মক্ষেত্রে</h3>
               <ul class="scenario-benefits">
                 <li class="scenario-benefit-item">
-                  <svg class="scenario-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <i class="fa-solid fa-check scenario-icon" aria-hidden="true"></i>
                   সারাদিন কমফোর্টেবল
                 </li>
                 <li class="scenario-benefit-item">
-                  <svg class="scenario-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <i class="fa-solid fa-check scenario-icon" aria-hidden="true"></i>
                   প্রফেশনাল লুক
                 </li>
                 <li class="scenario-benefit-item">
-                  <svg class="scenario-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <i class="fa-solid fa-check scenario-icon" aria-hidden="true"></i>
                   কাজে ফোকাস
                 </li>
               </ul>
@@ -171,11 +172,11 @@ export const renderUseCases = () => {
               <h3 class="scenario-title">পারিবারিক অনুষ্ঠান বা বিয়ে</h3>
               <ul class="scenario-benefits">
                 <li class="scenario-benefit-item">
-                  <svg class="scenario-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <i class="fa-solid fa-check scenario-icon" aria-hidden="true"></i>
                   দীর্ঘ সময় আরাম
                 </li>
                 <li class="scenario-benefit-item">
-                  <svg class="scenario-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <i class="fa-solid fa-check scenario-icon" aria-hidden="true"></i>
                   ছবিতে কনফিডেন্ট লুক
                 </li>
               </ul>
@@ -190,11 +191,11 @@ export const renderUseCases = () => {
               <h3 class="scenario-title">বাসায় নিয়মিত ব্যবহারে</h3>
               <ul class="scenario-benefits">
                 <li class="scenario-benefit-item">
-                  <svg class="scenario-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <i class="fa-solid fa-check scenario-icon" aria-hidden="true"></i>
                   হালকা ও নরম ফেব্রিক
                 </li>
                 <li class="scenario-benefit-item">
-                  <svg class="scenario-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <i class="fa-solid fa-check scenario-icon" aria-hidden="true"></i>
                   সারাদিন ব্যবহারযোগ্য
                 </li>
               </ul>
@@ -205,4 +206,3 @@ export const renderUseCases = () => {
     </section>
   `;
 };
-

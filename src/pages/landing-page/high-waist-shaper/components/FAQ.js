@@ -98,6 +98,8 @@ export const renderFAQ = () => {
         flex-shrink: 0;
       }
 
+      .faq-icon-wrapper i { font-size: 20px; }
+
       .faq-item.active .faq-icon-wrapper { transform: rotate(180deg); }
 
       .faq-answer {
@@ -140,7 +142,7 @@ export const renderFAQ = () => {
             <button class="faq-question">
               <span>সাইজ ভুল হলে কী করব?</span>
               <span class="faq-icon-wrapper">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
               </span>
             </button>
             <div class="faq-answer">
@@ -152,7 +154,7 @@ export const renderFAQ = () => {
             <button class="faq-question">
               <span>আসলেই কি দীর্ঘক্ষণ পরে থাকা যায়?</span>
               <span class="faq-icon-wrapper">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
               </span>
             </button>
             <div class="faq-answer">
@@ -164,7 +166,7 @@ export const renderFAQ = () => {
             <button class="faq-question">
               <span>বারবার ধুলে কি ইলাস্টিক ঢিলে হয়ে যাবে?</span>
               <span class="faq-icon-wrapper">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
               </span>
             </button>
             <div class="faq-answer">
@@ -176,7 +178,7 @@ export const renderFAQ = () => {
             <button class="faq-question">
               <span>ডেলিভারি পেতে কতদিন লাগে?</span>
               <span class="faq-icon-wrapper">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
               </span>
             </button>
             <div class="faq-answer">
@@ -188,7 +190,7 @@ export const renderFAQ = () => {
             <button class="faq-question">
               <span>পেমেন্ট কীভাবে করতে হবে?</span>
               <span class="faq-icon-wrapper">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
               </span>
             </button>
             <div class="faq-answer">
@@ -217,4 +219,3 @@ export const initFAQ = () => {
     });
   });
 };
-

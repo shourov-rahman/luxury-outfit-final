@@ -219,10 +219,8 @@ export const initLandingPageIndex = (appElement) => {
         gap: 1.25rem;
       }
 
-      .card-cta svg {
-        width: 20px;
-        height: 20px;
-        stroke-width: 2.5;
+      .card-cta i {
+        font-size: 20px;
       }
 
       @media (max-width: 640px) {
@@ -255,7 +253,7 @@ export const initLandingPageIndex = (appElement) => {
               <p class="card-desc">${page.description}</p>
               <div class="card-cta">
                 <span>View Collection</span>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                <i class="fa-solid fa-arrow-right-long" aria-hidden="true"></i>
               </div>
             </div>
           </a>
@@ -274,4 +272,3 @@ export const initLandingPageIndex = (appElement) => {
     initSmoothScroll();
   }, 100);
 };
-

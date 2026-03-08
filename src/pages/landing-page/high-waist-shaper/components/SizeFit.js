@@ -156,6 +156,7 @@ export const renderSizeFit = () => {
       .guarantee-icon {
         color: #f43f5e;
         flex-shrink: 0;
+        font-size: 16px;
       }
 
       .reassurance-box {
@@ -207,15 +208,15 @@ export const renderSizeFit = () => {
               <span class="guarantee-sub">ভুল সাইজ হলে বিনামূল্যে পাল্টে দেওয়া হবে</span>
               <ul class="guarantee-details">
                 <li class="guarantee-item">
-                  <svg class="guarantee-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <i class="fa-solid fa-check guarantee-icon" aria-hidden="true"></i>
                   ডেলিভারির ৭ দিনের মধ্যে এক্সচেঞ্জ করুন
                 </li>
                 <li class="guarantee-item">
-                  <svg class="guarantee-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <i class="fa-solid fa-check guarantee-icon" aria-hidden="true"></i>
                   কোনো এক্সট্রা খরচ নেই
                 </li>
                 <li class="guarantee-item">
-                  <svg class="guarantee-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <i class="fa-solid fa-check guarantee-icon" aria-hidden="true"></i>
                   শুধু আমাদের কল বা হোয়াটসঅ্যাপ করুন
                 </li>
               </ul>
@@ -230,4 +231,3 @@ export const renderSizeFit = () => {
     </section>
   `;
 };
-

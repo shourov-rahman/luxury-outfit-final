@@ -115,7 +115,7 @@ export const renderFooter = () => {
         font-size: 16px;
       }
 
-      .contact-icon { color: #f43f5e; flex-shrink: 0; }
+      .contact-icon { color: #f43f5e; flex-shrink: 0; font-size: 20px; }
 
       .operating-hours {
         font-family: 'Noto Sans Bengali', sans-serif;
@@ -176,6 +176,8 @@ export const renderFooter = () => {
         transition: all 400ms cubic-bezier(0.175, 0.885, 0.32, 1.275);
       }
 
+      .whatsapp-sticky i { font-size: 32px; }
+
       @media (min-width: 768px) {
         .whatsapp-sticky {
           width: 64px;
@@ -227,15 +229,15 @@ export const renderFooter = () => {
           <h3 class="footer-heading">প্রয়োজনীয় লিংক</h3>
           <ul class="footer-links">
             <li><a href="#order" class="footer-link-item">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+              <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
               অর্ডার করুন
             </a></li>
             <li><a href="#size-fit" class="footer-link-item">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+              <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
               সাইজ গাইড
             </a></li>
             <li><a href="#faq" class="footer-link-item">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+              <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
               সচরাচর জিজ্ঞাসা
             </a></li>
           </ul>
@@ -245,11 +247,11 @@ export const renderFooter = () => {
           <h3 class="footer-heading">যোগাযোগ</h3>
           <div class="contact-block">
             <span class="contact-item">
-              <svg class="contact-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+              <i class="fa-solid fa-phone contact-icon" aria-hidden="true"></i>
               01XXXXXXXXX
             </span>
             <span class="contact-item">
-              <svg class="contact-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+              <i class="fa-brands fa-facebook-f contact-icon" aria-hidden="true"></i>
               Facebook: Luxury Outfit
             </span>
             <span class="operating-hours">সকাল ১০টা - রাত ১০টা (প্রতিদিন)</span>
@@ -267,9 +269,8 @@ export const renderFooter = () => {
       </div>
 
       <a href="https://wa.me/8801XXXXXXXXX" class="whatsapp-sticky" aria-label="Order on WhatsApp">
-        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 1 1-7.6-11.7 8.38 8.38 0 0 1 3.8.9L21 3z"></path></svg>
+        <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
       </a>
     </footer>
   `;
 };
-

@@ -9,3 +9,8 @@
 ## Formatting
 - Prettier config: `.prettierrc`
 - Recommended: `pnpm exec prettier -w .`
+
+## Icons
+- Dependency: `@fortawesome/fontawesome-free`
+- Loaded in: `src/main.js`
+- Usage pattern: class-based icons (`<i class="fa-solid ...">`, `<i class="fa-brands ...">`)

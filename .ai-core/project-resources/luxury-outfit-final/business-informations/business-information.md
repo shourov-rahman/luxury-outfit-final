@@ -1,12 +1,11 @@
-
 ### Business Overview
 
 ```
 **Business Name:** Luxury Outfit
 
-**Industry/Niche:** Women’s Innerwear  
+**Industry/Niche:** Women’s Innerwear
 
-**Business Model:** D2C
+**Business Model:** D2C (ecommerce)
 
 **Business Stage:** Early
 
@@ -19,30 +18,30 @@
 **Business Decision Maker:** CEO
 ```
 
-### Products or Services 
+### Products or Services
 
 ```
-**Core Products:** 
+**Core Products:**
 - girls/women innerwear related producs
-- shapewear, Tummy control 
+- shapewear, Tummy control
 - Saree shapewear petticoat, Saree shapewear + blouse tape
-- bra 
+- bra
 - panties
 - Loungewear
 
-**Revenue Driver Product/Services:** 
+**Revenue Driver Product/Services:**
 
 
 ***Manufacturing Source:**
 - Products manufactured in China and sourced from local wholesale importers in Bangladesh.
 
-**Pricing structure:** 
+**Pricing structure:**
 - ৳600 – ৳1,200
 
 **Delivery Method:** Physical
 
-**Cost to Deliver:** 
-- Inside Dhaka: 70 Taka and Outside Dhaka 140 taka. 
+**Cost to Deliver:**
+- Inside Dhaka: 70 Taka and Outside Dhaka 140 taka.
 - Delivery is handled by a third-party courier service
 ```
 
@@ -51,7 +50,7 @@
 ```
 **Primary Business Goal:**
 - Building a Brand within 12 month
-- Positioning differently in market 
+- Positioning differently in market
 
 **Current Baseline:**
 - Revenue: [Current Revenue]
@@ -69,9 +68,9 @@
 - Build strong trust assets: collect customer reviews, return/exchange policies etc.
 ```
 
-
 ### D2C Ideal Customer Profile (ICP)
-#### D2C Ideal Customer Profile (ICP-1) 
+
+#### D2C Ideal Customer Profile (ICP-1)
 
 ```
 **Avatar:** Shapewear
@@ -97,14 +96,14 @@
 
 **Core Pain Points:**
 - Faces issues with belly bulge and poor fitting
-- Belly fat visible 
+- Belly fat visible
 - Poor-quality shapewear causing discomfort
 - Uncertainty whether the product will stay comfortable for long hours
 - Embarrassment buying innerwear products offline
 - Fear of wasting money on a product that won’t work
 
 **Goals and Desires:**
-- Look slim and elegant 
+- Look slim and elegant
 - Feel comfortable during long office hours or events (for working persons)
 - Increase confidence in social and family gatherings
 - Wants to feel confident and receive compliments
@@ -127,14 +126,14 @@
 - Dissatisfaction if product is too tight or poorly stitched
 ```
 
-#### D2C Ideal Customer Profile (ICP-2) 
+#### D2C Ideal Customer Profile (ICP-2)
 
 ```
 **Avatar:** Bras & Panties
 
 - **Demographics:**
   - Age: 20–35
-  - Location: Urban & semi-urban Bangladesh 
+  - Location: Urban & semi-urban Bangladesh
   - Income Level: ৳18,000 – ৳45,000 per month
   - Marital Status: Unmarried, Married
   - Occupation: University student, homemaker,  junior private job holder, call center agent, office assistant, home-based freelancer
@@ -145,7 +144,7 @@
   - Lifestyle includes long work or study hours, daily commuting, and staying at home after work
   - Aspires to feel physically comfortable and look neat in everyday outfits
 
- 
+
 **Budget Range:**
 - ৳600 – ৳1,000 per item
 
@@ -189,26 +188,26 @@
 ```
 **Brand Personality:** Empathetic, Confident, Trustworthy, Practical, Elegant
 
-**Brand Role in Customer's Life:** Trusted Companion & Problem-solver 
+**Brand Role in Customer's Life:** Trusted Companion & Problem-solver
 
 **Tone Guidelines:**
 - Culturally sensitive and modest, aligned with Bangladeshi values
 - Warm, reassuring, and understanding—speak like a supportive friend who truly gets the daily struggles Bangladeshi women face with body confidence and comfort
 - Conversational yet confident—avoid sounding clinical or overly technical about body or intimate wear
 - Respectful and dignified when discussing body concerns—never make customers feel judged or uncomfortable
-- What to avoid: 
-	- Overly salesy language 
+- What to avoid:
+	- Overly salesy language
 	- body-shaming undertones
 	- Unrealistic body claims or extreme slimming promises
 	- Westernized, bold, or sexualized messaging
 	- Western-centric beauty standards
-	- corporate jargon 
+	- corporate jargon
 	- Complex fashion or technical jargon
 	- overly casual slang
 
 **Messaging Objectives:**
 - Reassure customers about product quality, sizing accuracy, and comfort
-- Educate on how specific products solve real daily problems 
+- Educate on how specific products solve real daily problems
 - Differentiate through authentic Bangladeshi context and understanding of local lifestyle needs
 - Convert hesitant browsers into confident buyers through transparency and trust-building
 
@@ -221,13 +220,13 @@
 - "Quality innerwear that stays comfortable from morning to night—because you deserve better than constant adjustment"
 - "Easy sizing, hassle-free exchange, and real reviews from Bangladeshi customers like you"
 
-**Words/Phrases to Use:** 
+**Words/Phrases to Use:**
 Comfortable, confident, smooth fitting, all-day wear, breathable, stays in place, perfect for office/programs, true to size, easy exchange, Bangladeshi women, real comfort, trustworthy, reliable quality, নিরাপদ কেনাকাটা (safe shopping), সারাদিন আরাম (all-day comfort)
 
-**Words/Phrases to Avoid:** 
+**Words/Phrases to Avoid:**
 Body transformation, hide your flaws, problem areas, fix your body, instant results, revolutionary, miracle solution, sexy, glamorous, Western body ideals, technical fabric names without context, cheap, bargain
 
-**Emotional Range Allowed:** 
+**Emotional Range Allowed:**
 Medium to High
 
 - Allowed: Empathy for daily struggles, celebration of confidence, reassurance about concerns, warmth in understanding customer hesitation
